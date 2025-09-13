@@ -1,0 +1,9 @@
+#At time x allocated y bytes for process z from i to j
+At time 9 allocated 88 bytes for process 1 from 0 to 127
+At time 12 allocated 165 bytes for process 2 from 256 to 511
+At time 20 allocated 19 bytes for process 3 from 128 to 159
+At time 26 allocated 241 bytes for process 4 from 512 to 767
+At time 41 freed 88 bytes for process 1 from 0 to 127
+At time 66 freed 165 bytes for process 2 from 256 to 511
+At time 84 freed 19 bytes for process 3 from 128 to 159
+At time 89 freed 241 bytes for process 4 from 512 to 767
